@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111318">
+<title>배달 통합 수익판</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 100%; min-height: 100%; background: transparent; }
+  body { font-family: system-ui, -apple-system, "Noto Sans KR", sans-serif; color: #fff; }
+  .panel {
+    width: min(100%, 440px);
+    padding: 14px 16px;
+    border: 1px solid rgba(255,255,255,.16);
+    border-radius: 16px;
+    background: rgba(12,14,18,.88);
+    box-shadow: 0 5px 22px rgba(0,0,0,.28);
+    backdrop-filter: blur(8px);
+  }
+  .top, .line { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+  .brand { font-size: 13px; font-weight: 800; letter-spacing: .08em; }
+  .live { color:#35e58b; font-size:12px; font-weight:800; white-space:nowrap; }
+  .dot { display:inline-block; width:7px; height:7px; margin-right:5px; border-radius:50%; background:#35e58b; }
+  .total { margin: 9px 0 1px; font-size: clamp(28px, 8vw, 38px); line-height:1.12; font-weight:900; font-variant-numeric:tabular-nums; }
+  .sub { color:#aeb4bf; font-size:11px; margin-bottom:11px; }
+  .divider { height:1px; background:rgba(255,255,255,.15); margin:9px 0; }
+  .line { padding:4px 0; font-size:13px; }
+  .label { color:#e7eaf0; }
+  .value { color:#fff; font-weight:800; font-variant-numeric:tabular-nums; }
+  .foot { display:flex; justify-content:space-between; color:#aeb4bf; font-size:11px; margin-top:8px; }
+</style>
+</head>
+<body>
+  <main class="panel" aria-label="배달 통합 수익판">
+    <div class="top">
+      <div class="brand">DELIVERY LIVE</div>
+      <div class="live"><span class="dot"></span>LIVE</div>
+    </div>
+    <div class="total">₩0</div>
+    <div class="sub">오늘 통합 수익 · 자동 연동 전 미리보기</div>
+    <div class="divider"></div>
+    <div class="line"><span class="label">배민커넥트</span><span class="value">₩0</span></div>
+    <div class="line"><span class="label">쿠팡이츠</span><span class="value">₩0</span></div>
+    <div class="divider"></div>
+    <div class="foot"><span>오늘 배달 0건</span><span>수익 연동 준비 중</span></div>
+  </main>
+</body>
+</html>
